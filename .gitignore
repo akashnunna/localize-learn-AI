@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+backend/.env
+*.key
+
+# Runtime uploads, outputs & model weights
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/outputs/*
+!backend/outputs/.gitkeep
+backend/models/*.pt
+backend/models/*.pth
+backend/models/*.onnx
+!backend/models/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+# Local development files
+.env.*
+!.env.example
+
+# Build and test artifacts
+.coverage
+htmlcov/
+dist/
+build/
+backend/models/**/*.pt
+backend/models/**/*.pth
+backend/models/**/*.onnx

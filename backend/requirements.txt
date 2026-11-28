@@ -1,0 +1,14 @@
+Flask>=3.0.0
+Flask-CORS>=4.0.0
+python-dotenv>=1.0.1
+numpy>=1.26.0
+Pillow>=10.3.0
+opencv-python>=4.9.0
+torch>=2.2.0
+torchvision>=0.17.0
+easyocr>=1.7.1
+deep-translator>=1.11.4
+simple-lama-inpainting>=0.1.0
+requests>=2.31.0
+pytest>=8.0.0
+gunicorn>=22.0.0
